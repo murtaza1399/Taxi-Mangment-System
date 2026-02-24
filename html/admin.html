@@ -1,0 +1,92 @@
+
+<html>
+<head>
+	<style>
+			
+.header-right .form-control {
+  font-size: 14px;
+  padding: 0.575rem 0.75rem;
+
+  border: none;
+}
+
+.header-right .input-group-text {
+  margin-right: 0;
+  border-top-right-radius: .25rem !important;
+  border-bottom-right-radius: .25rem !important;
+  background: #fff;
+  border-color: #fff;
+}
+
+.header-right .txt-field {
+	border: solid #84bde6 1px;
+
+  margin-bottom: 1rem;
+}
+
+.header-right .lnr {
+  color: #222;
+}
+
+
+@media (max-width: 767px) {
+  .header-right .wrap-left {
+    padding-right: 15px !important;
+  }
+  .header-right .wrap-right {
+    padding-left: 15px !important;
+  }
+  .header-right .dates-wrap {
+    margin-top: 1rem;
+  }
+}
+
+.header-right .btn-lg {
+  margin-left:70px;
+  border: solid #84bde6 1px;
+  font-size: 14px;
+  color: #fff;
+  background-color: #000000;
+}
+
+@media (max-width: 480px) {
+  .header-right {
+    margin: 15px;
+  }
+}
+
+.wrap-left {
+  padding-right: 0.5rem !important;
+}
+
+.wrap-right {
+  padding-left: 0.5rem !important;
+}
+body{
+  opacity: 0;
+}
+body:hover {
+  opacity: 1;
+}
+
+	</style>
+</head>
+
+<body>
+
+
+	<div class="col-lg-4  col-md-6 header-right">
+	<div id="admin-login" >
+	<form method="post" class="form" id="forme">
+	<div class="from-group">
+	<input class="form-control txt-field" id="admin" type="text"  placeholder="Enter The Admin Name">
+	<input class="form-control txt-field" id="pass" type="password"  placeholder="Enter The Password" ><br>
+	<input class="btn btn-default btn-lg btn-block text-center text-uppercase" type="submit" onclick="meer()" value="send">
+	</form>
+	</div>
+	</div>
+	</div>
+	<script src="js/easing.min.js"></script>
+	<script src="js/log.js"></script>
+</body>
+</html>
